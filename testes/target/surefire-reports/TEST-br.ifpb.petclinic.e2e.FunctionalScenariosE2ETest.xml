@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="52.793" tests="20" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Alberto\OneDrive\Desktop\Project_test\testes\target\test-classes;C:\Users\Alberto\OneDrive\Desktop\Project_test\testes\target\classes;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter\5.12.2\junit-jupiter-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\Alberto\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.12.2\junit-jupiter-params-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;C:\Users\Alberto\.m2\repository\com\microsoft\playwright\playwright\1.52.0\playwright-1.52.0.jar;C:\Users\Alberto\.m2\repository\com\google\code\gson\gson\2.12.1\gson-2.12.1.jar;C:\Users\Alberto\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\Alberto\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Alberto\.m2\repository\com\microsoft\playwright\driver\1.52.0\driver-1.52.0.jar;C:\Users\Alberto\.m2\repository\com\microsoft\playwright\driver-bundle\1.52.0\driver-bundle-1.52.0.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-25.0.5.21-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Alberto\AppData\Local\Temp\surefire6366240999616579293\surefirebooter-20261203194836309_3.jar C:\Users\Alberto\AppData\Local\Temp\surefire6366240999616579293 2026-12-03T19-48-36_083-jvmRun1 surefire-20261203194836309_1tmp surefire_0-20261203194836309_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Alberto\OneDrive\Desktop\Project_test\testes\target\test-classes;C:\Users\Alberto\OneDrive\Desktop\Project_test\testes\target\classes;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter\5.12.2\junit-jupiter-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\Alberto\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.12.2\junit-jupiter-params-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\Alberto\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;C:\Users\Alberto\.m2\repository\com\microsoft\playwright\playwright\1.52.0\playwright-1.52.0.jar;C:\Users\Alberto\.m2\repository\com\google\code\gson\gson\2.12.1\gson-2.12.1.jar;C:\Users\Alberto\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\Alberto\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Alberto\.m2\repository\com\microsoft\playwright\driver\1.52.0\driver-1.52.0.jar;C:\Users\Alberto\.m2\repository\com\microsoft\playwright\driver-bundle\1.52.0\driver-bundle-1.52.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Alberto"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-10-22"/>
+    <property name="java.home" value="C:\Program Files\Microsoft\jdk-25.0.5.21-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Alberto\OneDrive\Desktop\Project_test\testes"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Alberto\AppData\Local\Temp\surefire6366240999616579293\surefirebooter-20261203194836309_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.5.0.2+1-LTS"/>
+    <property name="user.name" value="Alberto"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-15780179"/>
+    <property name="localRepository" value="C:\Users\Alberto\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Alberto\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.5.0.2"/>
+    <property name="user.dir" value="C:\Users\Alberto\OneDrive\Desktop\Project_test\testes"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-25.0.5.21-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft\jdk-25.0.5.21-hotspot\bin;C:\Program Files (x86)\STMicroelectronics\stlink_server;C:\ST\STM32CubeCLT_1.20.0;C:\ST\STM32CubeCLT_1.20.0\CMake\bin;C:\ST\STM32CubeCLT_1.20.0\st-arm-clang\bin;C:\ST\STM32CubeCLT_1.20.0\Ninja\bin;C:\ST\STM32CubeCLT_1.20.0\GNU-tools-for-STM32\bin;C:\ST\STM32CubeCLT_1.20.0\STLink-gdb-server\bin;C:\ST\STM32CubeCLT_1.20.0\STM32CubeProgrammer\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\GitHub CLI\;C:\msys64\ucrt64\bin;C:\Program Files (x86)\dotnet\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files (x86)\STMicroelectronics\stlink_server;C:\ST\STM32CubeCLT_1.20.0;C:\ST\STM32CubeCLT_1.20.0\CMake\bin;C:\ST\STM32CubeCLT_1.20.0\st-arm-clang\bin;C:\ST\STM32CubeCLT_1.20.0\Ninja\bin;C:\ST\STM32CubeCLT_1.20.0\GNU-tools-for-STM32\bin;C:\ST\STM32CubeCLT_1.20.0\STLink-gdb-server\bin;C:\ST\STM32CubeCLT_1.20.0\STM32CubeProgrammer\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\GitHub CLI\;C:\msys64\ucrt64\bin;C:\Users\Alberto\scoop\apps\python313\current\Scripts;C:\Users\Alberto\scoop\apps\python313\current;C:\Users\Alberto\scoop\apps\git\current\cmd;C:\Users\Alberto\scoop\apps\git\current\bin;C:\Users\Alberto\scoop\shims;C:\Users\Alberto\AppData\Local\Programs\Python\Launcher\;C:\Users\Alberto\AppData\Local\Microsoft\WindowsApps;C:\Users\Alberto\AppData\Local\Pr;C:\Users\Alberto\AppData\Local\Programs\Microsoft VS Code\bin;c:\Users\Alberto\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\Alberto\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="25.0.5.0.2+1-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="shouldKeepSearchFieldInvalidWhenOwnerDoesNotExist" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.948">
+    <system-out><![CDATA[[CHECK] owner not found validation message | esperado: texto contém 'not found' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldKeepSearchFieldInvalidWhenOwnerDoesNotExist() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayApplicationErrorPage" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.57">
+    <system-out><![CDATA[[CHECK] application error page | esperado: texto contém 'Something happened' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayApplicationErrorPage() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldRejectTelephoneWithInvalidLength" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.626">
+    <system-out><![CDATA[[CHECK] invalid telephone validation message | esperado: texto contém 'exactly 10 digits' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldRejectTelephoneWithInvalidLength() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldComparePetNamesWithoutCaseSensitivity" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="2.058">
+    <system-out><![CDATA[[CHECK] case-insensitive duplicate form remains open | esperado: texto contém 'Add New Pet' | obtido: 1 elemento(s) encontrado(s)
+[CHECK] case-insensitive pet name remains entered | esperado: max | obtido: max
+[PASS] FunctionalScenariosE2ETest.shouldComparePetNamesWithoutCaseSensitivity() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayOwnerDetails" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.834">
+    <system-out><![CDATA[[CHECK] owner details heading | esperado: texto contém 'Owner Information' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayOwnerDetails() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldRequireVisitDescription" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.862">
+    <system-out><![CDATA[[CHECK] required visit description message | esperado: texto contém 'required' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldRequireVisitDescription() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayVeterinarianDirectory" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.805">
+    <system-out><![CDATA[[CHECK] veterinarian directory | esperado: texto contém 'Veterinarians' | obtido: 2 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayVeterinarianDirectory() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayOwnerEditForm" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.506">
+    <system-out><![CDATA[[CHECK] owner edit form | esperado: texto contém 'Edit Owner' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayOwnerEditForm() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayOwnerSearchForm" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.588">
+    <system-out><![CDATA[[CHECK] owner search form | esperado: texto contém 'Find Owners' | obtido: 2 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayOwnerSearchForm() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldRejectPetBirthDateInTheFuture" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.785">
+    <system-out><![CDATA[[CHECK] future birth date form remains open | esperado: texto contém 'Add New Pet' | obtido: 1 elemento(s) encontrado(s)
+[CHECK] birth date field remains visible | esperado: true | obtido: true
+[PASS] FunctionalScenariosE2ETest.shouldRejectPetBirthDateInTheFuture() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayVeterinarianSpecialties" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.689">
+    <system-out><![CDATA[[CHECK] veterinarian specialties | esperado: texto contém 'Specialties' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayVeterinarianSpecialties() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayOwnerRegistrationForm" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.523">
+    <system-out><![CDATA[[CHECK] owner registration form | esperado: texto contém 'Owner' | obtido: 3 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayOwnerRegistrationForm() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldReturnToHomeFromMainNavigation" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.506">
+    <system-out><![CDATA[[CHECK] home navigation result | esperado: texto contém 'PetClinic' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldReturnToHomeFromMainNavigation() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayPetEditForm" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.535">
+    <system-out><![CDATA[[CHECK] pet edit form | esperado: texto contém 'Edit Pet' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayPetEditForm() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldShowPetsAfterOwnerSearch" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="2.024">
+    <system-out><![CDATA[[CHECK] owner search includes pets column | esperado: texto contém 'Pets' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldShowPetsAfterOwnerSearch() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayHomePage" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.396">
+    <system-out><![CDATA[[CHECK] home heading | esperado: texto contém 'PetClinic' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayHomePage() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayVisitRegistrationForm" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.794">
+    <system-out><![CDATA[[CHECK] visit registration form | esperado: texto contém 'Add Visit' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayVisitRegistrationForm() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldRejectDuplicatePetNameForSameOwner" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="2.11">
+    <system-out><![CDATA[[CHECK] duplicate pet form remains open | esperado: texto contém 'Add New Pet' | obtido: 1 elemento(s) encontrado(s)
+[CHECK] duplicate pet name remains entered | esperado: Max | obtido: Max
+[PASS] FunctionalScenariosE2ETest.shouldRejectDuplicatePetNameForSameOwner() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayPetRegistrationForm" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.498">
+    <system-out><![CDATA[[CHECK] pet registration form | esperado: texto contém 'Add New Pet' | obtido: 1 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayPetRegistrationForm() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+  <testcase name="shouldDisplayVisitHistory" classname="br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest" time="1.461">
+    <system-out><![CDATA[[CHECK] visit history | esperado: texto contém 'Visits' | obtido: 3 elemento(s) encontrado(s)
+[PASS] FunctionalScenariosE2ETest.shouldDisplayVisitHistory() | resultado: PASS | esperado: todas as asserções satisfeitas
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest
+-------------------------------------------------------------------------------
+Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 70.53 s -- in br.ifpb.petclinic.e2e.FunctionalScenariosE2ETest
