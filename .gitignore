@@ -1,0 +1,11 @@
+# Saída de build (gerada a cada mvn test / mvnw)
+target/
+
+# Evidências e relatório Allure: gerados a cada make test, ficam só na máquina local
+tests/evidence/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+

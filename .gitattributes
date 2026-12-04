@@ -1,0 +1,2 @@
+# Scripts shell rodam em containers Linux: mantém quebra de linha LF mesmo no Windows.
+*.sh text eol=lf

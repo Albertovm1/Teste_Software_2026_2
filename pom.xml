@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!--
+        Apenas agregador: compila a aplicação sob teste (petclinic, sem alterações) e o
+        projeto de testes (tests) no mesmo build, para os testes enxergarem as classes da aplicação.
+    -->
+    <groupId>br.ifpb.petclinic</groupId>
+    <artifactId>petclinic-test-project</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>petclinic</module>
+        <module>tests</module>
+    </modules>
+</project>
