@@ -1,0 +1,40 @@
+[
+  {
+    "name": "D-01 Visit is saved without a date (FR-20)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*visit form outcome ==> expected: <rejected> but was: <accepted>.*"
+  },
+  {
+    "name": "D-02 Visit dated today is rejected (FR-20)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*visit form outcome ==> expected: <accepted> but was: <rejected>.*"
+  },
+  {
+    "name": "D-03 Specialties label is not comma separated (FR-03)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*specialties label.*"
+  },
+  {
+    "name": "D-04 Duplicate pet message differs from 'already exists' (FR-15)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*expected to contain: 'already exists'.*"
+  },
+  {
+    "name": "D-05 Owner search message differs from 'not found' (FR-10)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*expected to contain: 'not found'.*"
+  },
+  {
+    "name": "D-06 Telephone message differs from 'exactly 10 digits' (FR-06)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": "(?s).*expected to contain: 'exactly 10 digits'.*"
+  },
+  {
+    "name": "Other product defects",
+    "matchedStatuses": ["failed"]
+  },
+  {
+    "name": "Test or environment errors",
+    "matchedStatuses": ["broken"]
+  }
+]
