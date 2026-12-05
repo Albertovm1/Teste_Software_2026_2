@@ -1,7 +1,7 @@
 # Testes de Software: Spring PetClinic
 
-Suíte de testes automatizados para o [Spring PetClinic](https://github.com/spring-projects/spring-petclinic),
-derivada do documento de casos de teste da disciplina (UT-01 a UT-05, IT-01 a IT-03, CT001 a CT012).
+Suíte de testes automatizados para o [PetClinic](https://github.com/spring-projects/spring-petclinic),
+derivada do documento de casos de teste da disciplina Testes de Software.
 
 ## Requisitos
 
@@ -48,4 +48,4 @@ Cada `make test` regenera `tests/evidence/`, que não é versionada (está no `.
 ## Resultado atual
 
 47 execuções: **38 aprovadas, 9 reprovadas**. As reprovações são divergências entre o PetClinic oficial e o
-documento de casos de teste, registradas como defeitos (D-01 a D-06) em `tests/evidence/DEFEITOS.md`, não falhas dos testes.
+documento de casos de teste, registradas como defeitos em `tests/evidence/DEFEITOS.md`, não falhas dos testes.
