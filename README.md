@@ -1,7 +1,13 @@
-# Testes de Software: Spring PetClinic
+# Testes de Software: PetClinic
 
-Suíte de testes automatizados para o [PetClinic](https://github.com/spring-projects/spring-petclinic),
-derivada do documento de casos de teste da disciplina Testes de Software.
+Projeto final da disciplina **Testes de Software**: uma suíte de testes automatizados para o
+[PetClinic](https://github.com/spring-projects/spring-petclinic), aplicação de referência do Spring
+para gestão de uma clínica veterinária (donos, pets, visitas e veterinários).
+
+Os testes implementam o documento de casos de teste elaborado na disciplina e cobrem três níveis:
+unitário, integração e ponta a ponta (E2E) pelo navegador. A aplicação é testada como está, sem nenhuma
+modificação. Quando o comportamento obtido difere do especificado, a divergência é registrada como defeito,
+com evidências geradas automaticamente a cada execução.
 
 ## Requisitos
 
@@ -45,6 +51,7 @@ Cada `make test` regenera `tests/evidence/`, que não é versionada (está no `.
 * `execution-evidence.txt`: o mesmo registro em texto, teste a teste.
 * `surefire-reports/` e `maven-output.log`: saída bruta do JUnit e do Maven.
 * `DEFEITOS.md`: defeitos encontrados (D-01 a D-06), com requisito, esperado e obtido. Escrito à mão, não é regenerado.
+
 ## Resultado atual
 
 47 execuções: **38 aprovadas, 9 reprovadas**. As reprovações são divergências entre o PetClinic oficial e o
