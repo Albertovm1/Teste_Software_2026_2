@@ -19,6 +19,8 @@ com evidências geradas automaticamente a cada execução.
 ```sh
 make app    # compila o PetClinic e sobe em segundo plano em http://localhost:8080
 make test   # confere se o PetClinic está no ar, roda a suíte e atualiza tests/evidence
+make report # gera de novo o relatório Allure da última execução, sem rodar os testes
+make open-report # abre o relatório Allure no navegador
 make stop   # derruba a aplicação
 make clean  # apaga a saída de build
 ```
@@ -28,7 +30,7 @@ make clean  # apaga a saída de build
 rodando, e termina com erro quando algum teste falha (o relatório é gerado mesmo assim).
 
 Containers criados: `petclinic-app` (aplicação), `petclinic-build` (compilação), `petclinic-tests`
-(suíte) e `petclinic-clean` (limpeza). Só o `petclinic-app` permanece; os outros são removidos ao terminar.
+(suíte), `petclinic-report` (relatório Allure) e `petclinic-clean` (limpeza). Só o `petclinic-app` permanece; os outros são removidos ao terminar.
 
 ## Estrutura
 

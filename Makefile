@@ -6,12 +6,24 @@ APP_JAR     := spring-petclinic-4.0.0-SNAPSHOT.jar
 APP         := petclinic-app
 APP_URL     := http://localhost:8080
 VOLUMES     := -v "$(CURDIR):/repo" -v petclinic-m2:/root/.m2
+REPORT      := tests/evidence/allure-report/index.html
 
-.PHONY: help app test stop clean
+# Comando que abre um arquivo no programa padrão do sistema (aqui, o navegador).
+ifeq ($(OS),Windows_NT)
+OPEN := powershell -NoProfile -Command "if (Test-Path '$(REPORT)') { Start-Process '$(REPORT)' } else { Write-Host 'No report yet. Run: make test (or make report)'; exit 1 }"
+else ifeq ($(shell uname -s),Darwin)
+OPEN := test -f $(REPORT) && open $(REPORT) || (echo "No report yet. Run: make test (or make report)" && exit 1)
+else
+OPEN := test -f $(REPORT) && xdg-open $(REPORT) || (echo "No report yet. Run: make test (or make report)" && exit 1)
+endif
+
+.PHONY: help app test report open-report stop clean
 
 help:
 	@echo "make app    build PetClinic and start it in the background on $(APP_URL)"
 	@echo "make test   check that PetClinic is up, run all tests and refresh tests/evidence"
+	@echo "make report rebuild the Allure report from the last test run (no tests are run)"
+	@echo "make open-report  open the Allure report in the browser"
 	@echo "make stop   stop and remove the PetClinic container"
 	@echo "make clean  delete build output (target folders)"
 
@@ -35,6 +47,15 @@ test:
 	docker run --rm -t --name petclinic-tests -e PETCLINIC_URL=http://host.docker.internal:8080 \
 		$(VOLUMES) -v petclinic-pw:/root/.cache/ms-playwright \
 		$(MAVEN_IMAGE) sh /repo/tests/run-in-container.sh
+
+# Gera de novo o relatório Allure (tests/evidence/allure-report/index.html) a partir dos
+# resultados da última execução, sem rodar os testes. O "make test" já gera o relatório.
+report:
+	docker run --rm --name petclinic-report $(VOLUMES) $(MAVEN_IMAGE) sh /repo/tests/generate-report.sh
+
+# Abre o relatório Allure no navegador padrão (é um arquivo único, não precisa de servidor).
+open-report:
+	@$(OPEN)
 
 stop:
 	-docker rm -f $(APP)

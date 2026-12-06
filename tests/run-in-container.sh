@@ -4,7 +4,6 @@
 # relatório Allure em tests/evidence.
 set -e
 cd /repo
-ALLURE_VERSION=2.46.2
 EVIDENCE=tests/evidence
 
 rm -rf tests/target
@@ -25,12 +24,7 @@ set +e
 tests_status=$(cat /tmp/tests-status)
 set -e
 
-echo "== Generating the Allure report"
-mvn -N -B -q dependency:copy -Dartifact=io.qameta.allure:allure-commandline:$ALLURE_VERSION:zip \
-    -DoutputDirectory=/tmp/allure
-(cd /tmp/allure && jar xf allure-commandline-$ALLURE_VERSION.zip)
-sh /tmp/allure/allure-$ALLURE_VERSION/bin/allure generate tests/target/allure-results \
-    -o $EVIDENCE/allure-report --clean --single-file
+sh tests/generate-report.sh
 
 echo "== Storing the evidence in $EVIDENCE"
 cp tests/target/execution-evidence.txt $EVIDENCE/
@@ -40,5 +34,4 @@ cp tests/target/surefire-reports/*.xml $EVIDENCE/surefire-reports/
 sed 's/\x1b\[[0-9;]*m//g' /tmp/maven-output.log > $EVIDENCE/maven-output.log
 
 tail -1 $EVIDENCE/execution-evidence.txt
-echo "Allure report: $EVIDENCE/allure-report/index.html"
 exit $tests_status
