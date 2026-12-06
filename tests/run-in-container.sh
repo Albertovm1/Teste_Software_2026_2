@@ -16,19 +16,6 @@ mvn -B -q -pl tests -am test-compile dependency:build-classpath \
 echo "== Installing Chromium for Playwright"
 java -cp "$(cat /tmp/cp.txt)" com.microsoft.playwright.CLI install --with-deps chromium > /dev/null
 
-# Os testes E2E precisam da aplicação no ar; espera até 2 minutos por ela.
-: "${PETCLINIC_URL:=http://host.docker.internal:8080}"
-echo "== Waiting for the application at $PETCLINIC_URL"
-tries=0
-until curl -sf -o /dev/null "$PETCLINIC_URL"; do
-    tries=$((tries + 1))
-    if [ "$tries" -ge 60 ]; then
-        echo "Application not reachable: the E2E tests will fail (start it with 'make app')."
-        break
-    fi
-    sleep 2
-done
-
 # Falhas de teste não interrompem o script: o relatório é gerado mesmo assim,
 # e o código de saída do Maven é devolvido no final.
 echo "== Running the tests"

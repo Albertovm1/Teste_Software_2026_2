@@ -17,13 +17,18 @@ com evidências geradas automaticamente a cada execução.
 ## Uso
 
 ```sh
-make app    # compila o PetClinic e sobe em http://localhost:8080
-make test   # roda a suíte e atualiza tests/evidence
+make app    # compila o PetClinic e sobe em segundo plano em http://localhost:8080
+make test   # confere se o PetClinic está no ar, roda a suíte e atualiza tests/evidence
 make stop   # derruba a aplicação
 make clean  # apaga a saída de build
 ```
 
-`make test` termina com erro quando algum teste falha. O relatório é gerado mesmo assim.
+`make app` libera o terminal assim que o container sobe; a aplicação fica no ar até `make stop`
+(logs: `docker logs -f petclinic-app`). `make test` para logo no início se o PetClinic não estiver
+rodando, e termina com erro quando algum teste falha (o relatório é gerado mesmo assim).
+
+Containers criados: `petclinic-app` (aplicação), `petclinic-build` (compilação), `petclinic-tests`
+(suíte) e `petclinic-clean` (limpeza). Só o `petclinic-app` permanece; os outros são removidos ao terminar.
 
 ## Estrutura
 
